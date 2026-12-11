@@ -17,6 +17,7 @@
 
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
+  img { max-width: 100%; height: auto; }
 
   body {
     margin: 0;
@@ -439,8 +440,43 @@
   @media (max-width: 600px) {
     .hero { padding: 16px 18px 28px; }
     .tux-logo { width: 108px; }
+
+    .site-title {
+      font-size: clamp(1.3rem, 6vw, 1.8rem);
+      letter-spacing: .045em;
+    }
+
+    nav.main-nav ul {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0;
+      overflow: visible;
+      padding: 0 8px;
+    }
+
+    nav.main-nav a {
+      padding: 10px 10px;
+      font-size: .82rem;
+    }
+
     main { padding: 32px 18px 56px; }
+
+    /* Dar ekranda iki yana yayılan metin yerine okunaklı sol hizalama */
+    .site-tagline,
+    section p,
+    .page-head .lead,
+    .card p,
+    .event p,
+    .feature-list li,
+    .steps p,
+    .join-box p {
+      text-align: left;
+      text-align-last: left;
+    }
+
+    .card { padding: 16px; }
     .join-box { padding: 22px 18px; }
+
     .event { flex-direction: column; gap: 10px; }
     .event .date { width: auto; align-self: flex-start; padding: 4px 12px; }
     .event .date span { display: inline; }
