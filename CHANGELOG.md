@@ -1,0 +1,104 @@
+# Değişiklik Günlüğü
+
+Bu dosya, **Linux Gelişim Ağı** tanıtım sitesinde yapılan tüm önemli
+değişiklikleri kaydeder.
+
+Biçim [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) yaklaşımına,
+sürüm numaraları ise [Semantic Versioning](https://semver.org/lang/tr/)
+ilkelerine göre düzenlenmiştir.
+
+---
+
+## [0.5.0] — 2026-12-11
+
+### Eklenen
+- Altı HTML dosyasının tamamının en üstüne, yorum satırı içinde **MIT License**
+  metni eklendi.
+- Telif hakkı bildirimi: `Copyright (c) 2026-2027 LGA ( Linux Gelişim Ağı )`.
+
+### Değiştirilen
+- README dosyasının lisans bölümü MIT Lisansı metniyle güncellendi.
+
+---
+
+## [0.4.0] — 2026-12-11
+
+### Eklenen
+- Tüm sayfalarda geçerli genel görsel kuralı: `img { max-width: 100%; height: auto; }`
+  sayesinde logonun ve ileride eklenecek görsellerin dar ekranlarda taşması engellendi.
+- `600px` altındaki ekranlar için genişletilmiş mobil medya sorgusu:
+  başlık, menü, kartlar, etkinlikler ve form alanları için ayrı düzenlemeler.
+
+### Değiştirilen
+- Mobilde üst menü, yatay kaydırma yerine alt satıra sarılacak şekilde
+  düzenlendi; böylece altı bağlantının tamamı tek bakışta görünür hâle geldi.
+- `Linux Gelişim Ağı` başlığı küçük ekranlarda taşmaması için
+  `clamp(1.3rem, 6vw, 1.8rem)` ve daha düşük harf aralığıyla yeniden boyutlandırıldı.
+- Mobilde iki yana yayılan (justify) metinler, okunabilirliği artırmak için
+  sol hizalı hâle getirildi. Masaüstünde justify düzeni korunuyor.
+- Mobilde logo genişliği `108px` olarak ayarlandı; kart ve "Bize Katıl"
+  kutusu iç boşlukları daraltıldı.
+- Etkinlik kartları mobilde alt alta (dikey) dizilecek şekilde güncellendi.
+
+### Düzeltilen
+- Küçük telefon genişliklerinde başlık ve menü kaynaklı yatay taşma giderildi.
+- Mobilde justify hizalamanın oluşturduğu düzensiz kelime boşlukları giderildi.
+
+### Doğrulama
+- Altı sayfanın tamamı `360px` ve `390px` genişliklerde tarayıcıda test edildi.
+- Sonuç: hiçbir sayfada yatay kaydırma (yatay taşma) yok.
+
+---
+
+## [0.3.0] — 2026-12-11
+
+### Değiştirilen
+- Başlangıçta gömülü SVG olarak çizilen Tux logosu yerine, projedeki
+  `img/250px-Tux.svg.png` görseli kullanılmaya başlandı.
+- Logo, tüm HTML sayfalarının **en üstüne**, ortalanmış şekilde yerleştirildi.
+- Üst bölüm `hero` ve `top-logo` sarmalayıcılarıyla yeniden yapılandırıldı;
+  logo sayfanın ilk içerik öğesi hâline getirildi.
+- Logoya tıklandığında ana sayfaya (`index.html`) dönülecek şekilde bağlantı eklendi.
+
+### Eklenen
+- Logoya `alt` metni ve bağlantıya `aria-label` eklendi.
+
+---
+
+## [0.2.0] — 2026-12-11
+
+### Eklenen
+- Ayrı HTML sayfaları oluşturuldu:
+  - `hakkimizda.html`
+  - `neler-yapiyoruz.html`
+  - `etkinlikler.html`
+  - `topluluk.html`
+  - `katil.html`
+- Tüm sayfalarda ortak ve birebir eşleşen üst menü (nav) ile alt menü (footer).
+- Bulunulan sayfayı vurgulayan aktif menü bağlantısı.
+- Sayfalar arası çapraz bağlantılar ve her sayfadan `katil.html` sayfasına
+  yönlendiren "Bize Katıl" çağrı kutusu.
+- `katil.html` için üç adımlı katılım rehberi ve taslak başvuru formu.
+
+### Değiştirilen
+- `index.html`, tüm bölümleri barındıran tek sayfa yerine; hoş geldiniz metni,
+  sayfa kartları ve katılım çağrısı içeren bir giriş sayfasına dönüştürüldü.
+- Menüye "Ana Sayfa" bağlantısı eklendi.
+
+### Doğrulama
+- Altı sayfadaki tüm bağlantıların aynı hedef kümesine sahip olduğu ve
+  kırık bağlantı bulunmadığı kontrol edildi.
+
+---
+
+## [0.1.0] — 2026-12-11
+
+### Eklenen
+- Projenin ilk taslağı: `index.html`.
+- En üstte ortada Tux logosu ve altında `Linux Gelişim Ağı` başlığı.
+- Sağdan ve soldan hizalanmış (`text-align: justify`), son satırı ortalanmış
+  tanıtım metni.
+- Hakkımızda, Neler Yapıyoruz?, Etkinlikler ve Topluluk bölümleri.
+- Etkinlik ve faaliyet kartları, "Bize Katıl" kutusu ve alt bilgi (footer).
+- Tüm stiller HTML dosyası içine gömülü olacak şekilde, harici bağımlılık
+  gerektirmeyen tek dosyalı yapı.

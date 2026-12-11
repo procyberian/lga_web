@@ -1,0 +1,174 @@
+# Linux Gelişim Ağı
+
+**Linux Gelişim Ağı**, Linux işletim sistemi ve açık kaynak ekosistemi
+etrafında öğrenmek, üretmek ve paylaşmak isteyenleri bir araya getiren
+bağımsız bir topluluğun tanıtım sitesidir.
+
+Bu depo, topluluğun web sitesinin **ilk taslağını** içerir. Site; harici
+kütüphane, çatı (framework) veya derleme adımı gerektirmeyen, tamamen
+**saf HTML ve gömülü CSS** ile hazırlanmıştır.
+
+> Not: Sayfalardaki metinler, etkinlik tarihleri ve formlar taslak
+> niteliğindedir. Gerçek içerik ve bağlantılar ilerleyen sürümlerde
+> eklenecektir.
+
+---
+
+## İçindekiler
+
+- [Özellikler](#özellikler)
+- [Sayfalar](#sayfalar)
+- [Dosya Yapısı](#dosya-yapısı)
+- [Çalıştırma](#çalıştırma)
+- [Tasarım Notları](#tasarım-notları)
+- [Mobil Uyumluluk](#mobil-uyumluluk)
+- [Yol Haritası](#yol-haritası)
+- [Katkı](#katkı)
+- [Lisans](#lisans)
+
+---
+
+## Özellikler
+
+- 🐧 Sayfanın en üstünde ortalanmış **Tux** logosu
+- 📄 Altı sayfalı, birbirine bağlı çok sayfalı yapı
+- 🔗 Tüm sayfalarda **birebir aynı** üst menü ve alt menü bağlantıları
+- ✅ Bulunulan sayfayı vurgulayan aktif menü durumu
+- 📱 Mobil uyumlu (duyarlı) yerleşim
+- 🎨 Açık tema, yeşil vurgu rengi ve kart tabanlı sade tasarım
+- 🧩 Harici bağımlılık yok; tek başına çalışan HTML dosyaları
+- ♿ Anlamsal HTML, `alt` metinleri ve `aria-label` ile temel erişilebilirlik
+- 🈺 Türkiye Türkçesi içerik
+
+---
+
+## Sayfalar
+
+| Sayfa | Dosya | İçerik |
+|---|---|---|
+| Ana Sayfa | `index.html` | Hoş geldiniz metni, sayfa kartları ve katılım çağrısı |
+| Hakkımızda | `hakkimizda.html` | Hikâye, misyon/vizyon ve topluluk değerleri |
+| Neler Yapıyoruz? | `neler-yapiyoruz.html` | Faaliyet kartları ve düzenli program |
+| Etkinlikler | `etkinlikler.html` | Yaklaşan etkinliklerin taslak takvimi |
+| Topluluk | `topluluk.html` | İletişim kanalları, kurallar ve mentorluk |
+| Katıl | `katil.html` | Katılım adımları ve taslak başvuru formu |
+
+Menüdeki **Ana Sayfa · Hakkımızda · Neler Yapıyoruz? · Etkinlikler ·
+Topluluk · Katıl** bağlantıları her sayfada aynı sırayla ve aynı hedeflerle
+yer alır. Alt menüde de aynı bağlantı kümesi bulunur.
+
+---
+
+## Dosya Yapısı
+
+```text
+lga/
+├── index.html              # Ana sayfa
+├── hakkimizda.html         # Hakkımızda
+├── neler-yapiyoruz.html    # Faaliyetler
+├── etkinlikler.html        # Etkinlik takvimi
+├── topluluk.html           # Topluluk
+├── katil.html              # Katılım ve başvuru formu
+├── img/
+│   └── 250px-Tux.svg.png   # Tux logosu
+├── CHANGELOG.md            # Sürüm bazlı değişiklik günlüğü
+└── README.md               # Bu dosya
+```
+
+Her HTML dosyası kendi CSS'ini `<style>` etiketi içinde barındırır. Bu sayede
+site, herhangi bir sunucu veya derleme aracı olmadan da açılabilir.
+
+---
+
+## Çalıştırma
+
+### Doğrudan tarayıcıda açma
+
+```bash
+xdg-open index.html
+```
+
+(veya `index.html` dosyasına çift tıklayın.)
+
+### Yerel sunucu ile açma
+
+Görsellerin ve sayfalar arası bağlantıların bir HTTP sunucusu üzerinden
+test edilmesi önerilir:
+
+```bash
+# Proje dizininde:
+python3 -m http.server 8000
+```
+
+Ardından tarayıcıda şu adresi açın:
+
+```text
+http://localhost:8000
+```
+
+---
+
+## Tasarım Notları
+
+- **Vurgu rengi:** yeşil (`#2f7d32`); açık arka plan (`#f6f8fa`) ile birlikte
+  kullanılır.
+- **Başlık:** Büyük harfli, geniş harf aralıklı `Linux Gelişim Ağı` başlığı.
+- **Tanıtım metni:** Masaüstünde sağdan ve soldan hizalanır (`justify`);
+  son satır ortalanır (`text-align-last: center`).
+- **Kartlar:** `repeat(auto-fit, minmax(220px, 1fr))` ızgarası ile ekran
+  genişliğine göre kendiliğinden sarılır.
+- **Menü:** Üst menü yapışkan (`position: sticky`) ve yarı saydam arka planlıdır.
+- **Yazı tipi:** Sistem yazı tipleri (`Segoe UI`, `Inter`, `system-ui`);
+  harici font yüklemesi yapılmaz.
+
+---
+
+## Mobil Uyumluluk
+
+Site, `viewport` etiketi ve `600px` kırılım noktalı medya sorgusu ile mobil
+cihazlara uyum sağlar:
+
+- Üst menü mobilde alt satıra sarılır; tüm bağlantılar görünür kalır.
+- Logo `108px` genişliğe küçülür.
+- Başlık boyutu `clamp()` ile ekrana göre ölçeklenir.
+- Kartlar ve etkinlikler alt alta dizilir.
+- Form alanları ekran genişliğinin tamamını kullanır.
+- Mobilde uzun metinler sol hizalı gösterilir (okunabilirlik için).
+
+Test edilen genişlikler: **360px** ve **390px**. Altı sayfada da yatay
+kaydırma/taşma görülmemiştir.
+
+---
+
+## Yol Haritası
+
+Taslak sürümün ardından planlanan geliştirmeler:
+
+- [ ] Başvuru formunun bir sunucuya/API'ye bağlanması
+- [ ] Gerçek etkinlik takvimi ve kayıt bağlantıları
+- [ ] Forum, sohbet ve kod deposu bağlantılarının eklenmesi
+- [ ] Blog/bülten bölümü
+- [ ] Koyu tema desteği
+- [ ] `favicon` ve sosyal medya önizleme (Open Graph) etiketleri
+- [ ] Ortak CSS dosyasına geçiş ve bakım kolaylığı
+- [ ] Erişilebilirlik ve SEO denetimlerinin genişletilmesi
+
+---
+
+## Katkı
+
+Topluluk katkılarına açığız. Bir hata bulursanız veya öneriniz varsa:
+
+1. Bir konu (issue) açın ya da mevcut konuya yorum yapın.
+2. Değişikliğinizi küçük ve açıklayıcı tutun.
+3. Metinlerde Türkiye Türkçesi yazım kurallarına özen gösterin.
+
+Bu taslak aşamasında iletişim kanalları henüz siteye bağlanmamıştır.
+
+---
+
+## Lisans
+
+Bu taslak için henüz bir lisans belirlenmemiştir. Lisans bilgisi
+netleşene kadar içeriğin kullanımı için proje sahipleriyle iletişime
+geçilmesi önerilir.
