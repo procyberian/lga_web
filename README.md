@@ -8,7 +8,7 @@ Bu depo, topluluğun web sitesinin **ilk taslağını** içerir. Site; harici
 kütüphane, çatı (framework) veya derleme adımı gerektirmeyen, tamamen
 **saf HTML ve gömülü CSS** ile hazırlanmıştır.
 
-> Not: Sayfalardaki metinler, etkinlik tarihleri ve formlar taslak
+> Not: Sayfalardaki metinler ve etkinlik tarihleri taslak
 > niteliğindedir. Gerçek içerik ve bağlantılar ilerleyen sürümlerde
 > eklenecektir.
 
@@ -34,6 +34,7 @@ kütüphane, çatı (framework) veya derleme adımı gerektirmeyen, tamamen
 - 📄 Altı sayfalı, birbirine bağlı çok sayfalı yapı
 - 🔗 Tüm sayfalarda **birebir aynı** üst menü ve alt menü bağlantıları
 - ✅ Bulunulan sayfayı vurgulayan aktif menü durumu
+- ✉️ Her sayfanın altında, `bilgi@linux.web.tr` adresine e-posta gönderen **Aramıza Katıl** butonu
 - 📱 Mobil uyumlu (duyarlı) yerleşim
 - 🎨 Açık tema, yeşil vurgu rengi ve kart tabanlı sade tasarım
 - 🧩 Harici bağımlılık yok; tek başına çalışan HTML dosyaları
@@ -51,7 +52,7 @@ kütüphane, çatı (framework) veya derleme adımı gerektirmeyen, tamamen
 | Neler Yapıyoruz? | `neler-yapiyoruz.html` | Faaliyet kartları ve düzenli program |
 | Etkinlikler | `etkinlikler.html` | Yaklaşan etkinliklerin taslak takvimi |
 | Topluluk | `topluluk.html` | İletişim kanalları, kurallar ve mentorluk |
-| Katıl | `katil.html` | Katılım adımları ve taslak başvuru formu |
+| Katıl | `katil.html` | Üç adımlı katılım rehberi |
 
 Menüdeki **Ana Sayfa · Hakkımızda · Neler Yapıyoruz? · Etkinlikler ·
 Topluluk · Katıl** bağlantıları her sayfada aynı sırayla ve aynı hedeflerle
@@ -68,7 +69,7 @@ lga/
 ├── neler-yapiyoruz.html    # Faaliyetler
 ├── etkinlikler.html        # Etkinlik takvimi
 ├── topluluk.html           # Topluluk
-├── katil.html              # Katılım ve başvuru formu
+├── katil.html              # Katılım rehberi
 ├── img/
 │   └── 250px-Tux.svg.png   # Tux logosu
 ├── CHANGELOG.md            # Sürüm bazlı değişiklik günlüğü
@@ -132,7 +133,6 @@ cihazlara uyum sağlar:
 - Logo `108px` genişliğe küçülür.
 - Başlık boyutu `clamp()` ile ekrana göre ölçeklenir.
 - Kartlar ve etkinlikler alt alta dizilir.
-- Form alanları ekran genişliğinin tamamını kullanır.
 - Mobilde uzun metinler sol hizalı gösterilir (okunabilirlik için).
 
 Test edilen genişlikler: **360px** ve **390px**. Altı sayfada da yatay
@@ -144,7 +144,6 @@ kaydırma/taşma görülmemiştir.
 
 Taslak sürümün ardından planlanan geliştirmeler:
 
-- [ ] Başvuru formunun bir sunucuya/API'ye bağlanması
 - [ ] Gerçek etkinlik takvimi ve kayıt bağlantıları
 - [ ] Forum, sohbet ve kod deposu bağlantılarının eklenmesi
 - [ ] Blog/bülten bölümü
@@ -163,7 +162,8 @@ Topluluk katkılarına açığız. Bir hata bulursanız veya öneriniz varsa:
 2. Değişikliğinizi küçük ve açıklayıcı tutun.
 3. Metinlerde Türkiye Türkçesi yazım kurallarına özen gösterin.
 
-Bu taslak aşamasında iletişim kanalları henüz siteye bağlanmamıştır.
+Katılım ve iletişim için sayfalardaki **Aramıza Katıl** butonu,
+`bilgi@linux.web.tr` adresine e-posta oluşturur.
 
 ---
 

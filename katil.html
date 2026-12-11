@@ -377,58 +377,6 @@ SOFTWARE.
 
   .btn:hover { background: #256328; transform: translateY(-1px); }
 
-  /* Form */
-  .join-form {
-    max-width: 640px;
-    margin: 24px auto 0;
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 24px;
-    text-align: left;
-  }
-
-  .join-form .field { margin-bottom: 16px; }
-
-  .join-form label {
-    display: block;
-    font-weight: 700;
-    font-size: .88rem;
-    margin: 0 0 6px;
-    color: var(--ink);
-  }
-
-  .join-form input,
-  .join-form textarea,
-  .join-form select {
-    width: 100%;
-    font: inherit;
-    padding: 10px 12px;
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    background: #fbfdfb;
-    color: var(--ink);
-  }
-
-  .join-form input:focus,
-  .join-form textarea:focus,
-  .join-form select:focus {
-    outline: 2px solid var(--accent-soft);
-    border-color: var(--accent);
-  }
-
-  .join-form textarea { min-height: 120px; resize: vertical; }
-
-  .join-form button { font: inherit; border: 0; cursor: pointer; }
-
-  .form-note {
-    max-width: 640px;
-    margin: 12px auto 0;
-    font-size: .82rem;
-    color: var(--muted);
-    text-align: center;
-  }
-
   /* ---------- FOOTER ---------- */
 
   footer {
@@ -570,34 +518,14 @@ SOFTWARE.
       </ol>
     </section>
 
-    <section>
-      <h2>Başvuru Formu</h2>
-      <form class="join-form" action="#" method="post">
-        <div class="field">
-          <label for="ad">Ad Soyad</label>
-          <input id="ad" name="ad" type="text" placeholder="Adınız ve soyadınız" required>
-        </div>
-        <div class="field">
-          <label for="eposta">E-posta</label>
-          <input id="eposta" name="eposta" type="email" placeholder="ornek@eposta.com" required>
-        </div>
-        <div class="field">
-          <label for="ilgi">İlgi Alanı</label>
-          <select id="ilgi" name="ilgi">
-            <option>Eğitim &amp; Atölyeler</option>
-            <option>Açık Kaynak Projeler</option>
-            <option>Mentorluk</option>
-            <option>Çeviri &amp; Dokümantasyon</option>
-            <option>Altyapı &amp; Sistem Yönetimi</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="mesaj">Kısa Mesaj</label>
-          <textarea id="mesaj" name="mesaj" placeholder="Kendinizden ve beklentilerinizden kısaca bahsedin..."></textarea>
-        </div>
-        <button class="btn" type="submit">Başvuruyu Gönder</button>
-      </form>
-      <p class="form-note">Bu form taslaktır; henüz bir sunucuya bağlı değildir.</p>
+    <section class="join-box">
+      <h2>Bize Katıl</h2>
+      <p>
+        İster yeni başlıyor olun ister yıllardır Linux kullanıyor olun, bu ağda
+        size yer var. Aramıza katılmak, soru sormak veya bir projeye katkı
+        vermek için bize e-posta gönderebilirsiniz.
+      </p>
+      <a class="btn" href="mailto:bilgi@linux.web.tr?subject=Aram%C4%B1za%20Kat%C4%B1lmak%20%C4%B0stiyorum">Aramıza Katıl</a>
     </section>
   </main>
 

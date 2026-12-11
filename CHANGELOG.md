@@ -9,6 +9,32 @@ ilkelerine göre düzenlenmiştir.
 
 ---
 
+## [0.7.0] — 2026-12-11
+
+### Değiştirilen
+- Tüm HTML sayfalarının altındaki **Aramıza Katıl** butonu, `katil.html`
+  yerine `mailto:bilgi@linux.web.tr` bağlantısına yönlendirildi.
+- Buton, "Aramıza Katılmak İstiyorum" konu başlığıyla e-posta istemcisini açar.
+- "Bize Katıl" kutusundaki metin, e-posta ile katılımı açıklayacak şekilde güncellendi.
+
+### Eklenen
+- `katil.html` sayfasının altına da "Bize Katıl" kutusu ve e-posta butonu eklendi;
+  böylece altı sayfanın tamamında buton bulunuyor.
+
+---
+
+## [0.6.0] — 2026-12-11
+
+### Kaldırılan
+- `katil.html` sayfasının altındaki **Başvuru Formu** bölümü kaldırıldı.
+- Kullanılmayan form stilleri (`join-form`, `form-note`) temizlendi.
+
+### Değiştirilen
+- Katıl sayfası artık yalnızca üç adımlı katılım rehberini içeriyor.
+- README'deki Katıl açıklaması, mobil uyumluluk notları ve yol haritası güncellendi.
+
+---
+
 ## [0.5.0] — 2026-12-11
 
 ### Eklenen
