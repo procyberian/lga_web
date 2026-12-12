@@ -63,7 +63,7 @@ yer alır. Alt menüde de aynı bağlantı kümesi bulunur.
 ## Dosya Yapısı
 
 ```text
-lga/
+lga_web/
 ├── index.html              # Ana sayfa
 ├── hakkimizda.html         # Hakkımızda
 ├── neler-yapiyoruz.html    # Faaliyetler
@@ -72,8 +72,17 @@ lga/
 ├── katil.html              # Katılım rehberi
 ├── img/
 │   └── 250px-Tux.svg.png   # Tux logosu
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.md
+│   │   ├── feature_request.md
+│   │   └── config.yml
+│   └── PULL_REQUEST_TEMPLATE.md
 ├── CHANGELOG.md            # Sürüm bazlı değişiklik günlüğü
-└── README.md               # Bu dosya
+├── CONTRIBUTING.md         # Katkı rehberi
+├── LICENSE                 # MIT lisansı
+├── README.md               # Bu dosya
+└── SECURITY.md             # Güvenlik politikası
 ```
 
 Her HTML dosyası kendi CSS'ini `<style>` etiketi içinde barındırır. Bu sayede
@@ -161,6 +170,13 @@ Topluluk katkılarına açığız. Bir hata bulursanız veya öneriniz varsa:
 1. Bir konu (issue) açın ya da mevcut konuya yorum yapın.
 2. Değişikliğinizi küçük ve açıklayıcı tutun.
 3. Metinlerde Türkiye Türkçesi yazım kurallarına özen gösterin.
+
+Ayrıntılı süreç, dal adlandırma, commit kuralları ve test kontrol listesi için
+[CONTRIBUTING.md](CONTRIBUTING.md) dosyasına bakın. Hata ve özellik önerisi
+şablonları ile pull request şablonu `.github/` dizininde hazır bulunur.
+
+Güvenlik açıklarını lütfen herkese açık issue olarak bildirmeyin; bildirim
+süreci ve şifreli iletişim için [SECURITY.md](SECURITY.md) dosyasını izleyin.
 
 Katılım ve iletişim için sayfalardaki **Aramıza Katıl** butonu,
 `bilgi@linux.web.tr` adresine e-posta oluşturur.

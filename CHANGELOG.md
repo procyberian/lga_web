@@ -9,6 +9,26 @@ ilkelerine göre düzenlenmiştir.
 
 ---
 
+## [0.8.0] — 2026-12-12
+
+### Eklenen
+- `CONTRIBUTING.md`: katkı türleri, geliştirme ortamı, dal ve commit kuralları,
+  kod/içerik standartları, test kontrol listesi ve iletişim süreci.
+- `SECURITY.md`: desteklenen sürümler, güvenlik açığı bildirim süreci, kapsam,
+  sorumlu açıklama ilkeleri ve şifreli iletişim bilgileri.
+- `.github/ISSUE_TEMPLATE/bug_report.md` (Hata Bildirimi şablonu).
+- `.github/ISSUE_TEMPLATE/feature_request.md` (Özellik Önerisi şablonu).
+- `.github/ISSUE_TEMPLATE/config.yml` (e-posta ve güvenlik iletişim bağlantıları).
+- `.github/PULL_REQUEST_TEMPLATE.md` (pull request kontrol listesi).
+- Güvenlik bildirimleri için `bilgi@linux.web.tr` iletişim adresi.
+- GPG anahtar kimliğinin yakında ekleneceği ve şifreli iletişimin şimdiden
+  teşvik edildiği bilgisi.
+
+### Değiştirilen
+- `README.md` dosya yapısı ve katkı bölümü yeni belgelere bağlandı.
+
+---
+
 ## [0.7.0] — 2026-12-11
 
 ### Değiştirilen

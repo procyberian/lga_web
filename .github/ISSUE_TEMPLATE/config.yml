@@ -1,0 +1,10 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: E-posta ile İletişim
+    url: mailto:bilgi@linux.web.tr
+    about: Sorularınız, önerileriniz ve özel konular için bize e-posta gönderin.
+
+  - name: Güvenlik Açığı Bildirimi
+    url: https://github.com/procyberian/lga_web/security/policy
+    about: Güvenlik açıklarını herkese açık issue olarak bildirmeyin; SECURITY.md dosyasını okuyun.
