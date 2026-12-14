@@ -60,19 +60,34 @@ lütfen unutmayın.
 ## Şifreli İletişim
 
 Hassas güvenlik bildirimleri için **şifreli iletişim teşvik edilmektedir**.
+Mümkünse bildiriminizi aşağıdaki GPG anahtarıyla şifreleyin.
 
-> **GPG anahtar kimliği (Key ID) yakında bu bölümde yayımlanacaktır.**
-> Anahtar yayımlandığında, güvenlik bildirimlerinizi bu anahtarla şifrelemeniz
-> önerilir.
+**GPG Key ID:** `0x2B0ABE1386A02C04`
 
-Anahtar henüz yayımlanmadığı için:
+### Anahtarı edinme
 
-- Şifreli iletişim kurmak isteyenler, açık anahtarı
-  [bilgi@linux.web.tr](mailto:bilgi@linux.web.tr) adresinden talep edebilir.
-- Anahtar yayımlandığında parmak izi (fingerprint) ve Key ID bu belgeye
-  eklenecektir.
+- Açık anahtarı [bilgi@linux.web.tr](mailto:bilgi@linux.web.tr) adresinden
+  talep edebilirsiniz.
+- Anahtarı, yapılandırılmış olduğunuz anahtar sunucusundan da içe
+  aktarabilirsiniz:
 
-**GPG Key ID:** `yakında eklenecek`
+  ```bash
+  gpg --recv-keys 0x2B0ABE1386A02C04
+  ```
+
+### Şifreli bildirim gönderme
+
+Anahtarı içe aktardıktan sonra bildiriminizi şu şekilde şifreleyebilirsiniz:
+
+```bash
+gpg --encrypt --recipient 0x2B0ABE1386A02C04 bildirim.txt
+```
+
+Oluşan `bildirim.txt.gpg` dosyasını
+[bilgi@linux.web.tr](mailto:bilgi@linux.web.tr) adresine gönderin.
+
+> Anahtar kimliği değiştiğinde bu belge güncellenecektir. Şifreli iletişim
+> kurarken güncel anahtar kimliğini bu sayfadan doğrulayın.
 
 Şifreli iletişim, özellikle aşağıdaki durumlarda önemle önerilir:
 

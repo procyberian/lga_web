@@ -177,6 +177,7 @@ Ayrıntılı süreç, dal adlandırma, commit kuralları ve test kontrol listesi
 
 Güvenlik açıklarını lütfen herkese açık issue olarak bildirmeyin; bildirim
 süreci ve şifreli iletişim için [SECURITY.md](SECURITY.md) dosyasını izleyin.
+**GPG anahtar kimliği:** `0x2B0ABE1386A02C04`
 
 Katılım ve iletişim için sayfalardaki **Aramıza Katıl** butonu,
 `bilgi@linux.web.tr` adresine e-posta oluşturur.

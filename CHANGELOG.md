@@ -9,6 +9,20 @@ ilkelerine göre düzenlenmiştir.
 
 ---
 
+## [0.9.0] — 2026-12-14
+
+### Değiştirilen
+- GPG anahtar kimliği `0x2B0ABE1386A02C04` olarak belirlendi; `SECURITY.md`,
+  `CONTRIBUTING.md` ve `README.md` dosyalarında belirtildi.
+- `SECURITY.md` içindeki "yakında eklenecek" ifadeleri kaldırıldı; şifreli
+  iletişim yönlendirmeleri güncel anahtarla yenilendi.
+
+### Eklenen
+- Anahtarı içe aktarma (`gpg --recv-keys`) ve şifreli bildirim gönderme
+  (`gpg --encrypt`) adımları.
+
+---
+
 ## [0.8.0] — 2026-12-12
 
 ### Eklenen

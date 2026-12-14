@@ -207,13 +207,16 @@ Pull request açmadan önce aşağıdaki maddeleri kontrol edin:
 
 ### Şifreli iletişim
 
-- **GPG anahtar kimliği (Key ID) yakında** [SECURITY.md](SECURITY.md)
-  içinde yayımlanacaktır.
-- Şifreli iletişim **şimdiden teşvik edilmektedir**. GPG anahtarı
-  yayımlandığında hassas konular için bu anahtarı kullanmanız önerilir.
-- Anahtar yayımlanana kadar şifreli iletişim kurmak için
-  [bilgi@linux.web.tr](mailto:bilgi@linux.web.tr) adresinden açık anahtarı
-  talep edebilirsiniz.
+- **GPG anahtar kimliği (Key ID):** `0x2B0ABE1386A02C04`
+- Şifreli iletişim teşvik edilmektedir; hassas konularda bildiriminizi bu
+  anahtarla şifrelemeniz önerilir.
+- Açık anahtarı [bilgi@linux.web.tr](mailto:bilgi@linux.web.tr) adresinden
+  talep edebilir veya yapılandırılmış anahtar sunucunuzdan içe aktarabilirsiniz:
+
+  ```bash
+  gpg --recv-keys 0x2B0ABE1386A02C04
+  ```
+
 - Güvenlik açığı bildirimlerinde lütfen [SECURITY.md](SECURITY.md) dosyasını
   izleyin.
 
