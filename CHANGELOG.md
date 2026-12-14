@@ -9,6 +9,32 @@ ilkelerine göre düzenlenmiştir.
 
 ---
 
+## [0.9.1] — 2026-12-14
+
+### Eklenen
+- Altı sayfanın tamamındaki **Bize Katıl** bölümünde, tanıtım metninin hemen
+  altına GPG anahtar kimliği (`0x2B0ABE1386A02C04`) eklendi. Böylece ziyaretçi,
+  şifreli iletişim için gereken anahtarı sayfadan ayrılmadan görebiliyor.
+- `.gpg-note` ve `.gpg-note code` stilleri tanımlandı: anahtar kimliği beyaz
+  zeminli, ince yeşil kenarlıklı bir kod etiketi içinde gösteriliyor; dar
+  ekranlarda taşmayı önlemek için `word-break: break-all` kullanılıyor.
+
+### Değiştirilen
+- `README.md` baştan düzenlendi. Projenin amacı, sunduğu olanaklar, sayfalar,
+  özellikler, hızlı başlangıç, dosya yapısı, tasarım yaklaşımı, mobil uyumluluk,
+  güvenlik ve şifreli iletişim, katkı süreci, sürümleme ve lisans bilgileri tek
+  belgede toplandı.
+- README'ye güncel durum bilgisi (`v0.9.1`), GPG anahtar kimliği ve sürüm/etiket
+  tablosu eklendi.
+
+### Doğrulama
+- Altı HTML dosyasında da `gpg-note` sınıfının ve anahtar kimliğinin birer kez
+  yer aldığı doğrulandı.
+- README ve CHANGELOG içindeki göreli bağlantıların geçerli olduğu kontrol
+  edildi.
+
+---
+
 ## [0.9.0] — 2026-12-14
 
 ### Değiştirilen
