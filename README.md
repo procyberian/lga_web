@@ -6,10 +6,12 @@ bağımsız bir topluluktur. Bu depo, topluluğun tanıtım sitesini ve proje
 belgelerini barındırır.
 
 Site; harici kütüphane, çatı (framework), paket yöneticisi veya derleme adımı
-gerektirmeyen, tamamen **saf HTML ve gömülü CSS** ile hazırlanmış altı sayfalık
-bir tanıtım sitesidir. Amaç; Linux'u yeni tanıyanlara sade bir başlangıç
-sunmak, deneyimli kullanıcılar arasında bilgi paylaşımını kolaylaştırmak ve
-Türkçe açık kaynak kaynakların çoğalmasına katkı vermektir.
+gerektirmeyen, **HTML, CSS ve küçük bir JavaScript dil yönlendiricisi** ile
+hazırlanmış iki dilli, çok sayfalı bir tanıtım sitesidir. Türkçe sayfalar depo
+kökünde, US English sayfalar [`en/`](en/) dizininde ayrı HTML dosyalarıdır.
+Amaç; Linux'u yeni tanıyanlara sade bir başlangıç sunmak, deneyimli kullanıcılar
+arasında bilgi paylaşımını kolaylaştırmak ve Türkçe açık kaynak kaynakların
+çoğalmasına katkı vermektir.
 
 > **Durum:** Taslak sürüm — `v0.9.1` (14 Aralık 2026)
 > Sayfalardaki metinler ve etkinlik tarihleri taslak niteliğindedir; gerçek
@@ -21,7 +23,7 @@ Türkçe açık kaynak kaynakların çoğalmasına katkı vermektir.
 
 - [Proje Hakkında](#proje-hakkında)
 - [Neler Sunuyoruz?](#neler-sunuyoruz)
-- [Sayfalar](#sayfalar)
+- [Sayfalar ve diller](#sayfalar-ve-diller)
 - [Öne Çıkan Özellikler](#öne-çıkan-özellikler)
 - [Hızlı Başlangıç](#hızlı-başlangıç)
 - [Proje Yapısı](#proje-yapısı)
@@ -71,27 +73,30 @@ duyurur ve yeni katılımcılara yol gösterir.
 
 ---
 
-## Sayfalar
+## Sayfalar ve diller
 
-| Sayfa | Dosya | İçerik |
-|---|---|---|
-| Ana Sayfa | `index.html` | Hoş geldiniz metni, sayfa kartları ve katılım çağrısı |
-| Hakkımızda | `hakkimizda.html` | Hikâye, misyon/vizyon ve topluluk değerleri |
-| Neler Yapıyoruz? | `neler-yapiyoruz.html` | Faaliyet kartları ve düzenli program |
-| Etkinlikler | `etkinlikler.html` | Yaklaşan etkinliklerin taslak takvimi |
-| Topluluk | `topluluk.html` | İletişim kanalları, kurallar ve mentorluk |
-| Katıl | `katil.html` | Üç adımlı katılım rehberi |
+| Sayfa | Türkçe dosya | US English file | İçerik |
+|---|---|---|---|---|
+| Ana Sayfa | `index.html` | [`en/index.html`](en/index.html) | Hoş geldiniz, sayfa kartları ve katılım çağrısı |
+| Hakkımızda | `hakkimizda.html` | [`en/about.html`](en/about.html) | Hikâye, misyon/vizyon ve topluluk değerleri |
+| Neler Yapıyoruz? | `neler-yapiyoruz.html` | [`en/what-we-do.html`](en/what-we-do.html) | Faaliyet kartları ve düzenli program |
+| Etkinlikler | `etkinlikler.html` | [`en/events.html`](en/events.html) | Yaklaşan etkinliklerin taslak takvimi |
+| Raporlar | `raporlar.html` | [`en/reports.html`](en/reports.html) | Rapor arşivi |
+| Topluluk | `topluluk.html` | [`en/community.html`](en/community.html) | İletişim kanalları, kurallar ve mentorluk |
+| Katıl | `katil.html` | [`en/join.html`](en/join.html) | Üç adımlı katılım rehberi |
 
 Üst menüdeki **Ana Sayfa · Hakkımızda · Neler Yapıyoruz? · Etkinlikler ·
-Topluluk · Katıl** bağlantıları her sayfada aynı sırayla ve aynı hedeflerle yer
-alır. Alt menüde de aynı bağlantı kümesi bulunur.
+Raporlar · Topluluk · Katıl** bağlantıları her dilde aynı sırayı izler ve kendi
+dilindeki sayfalara gider. Sağ üstteki dil seçici, mevcut sayfanın diğer dildeki
+karşılığına yönlendirir.
 
 ---
 
 ## Öne Çıkan Özellikler
 
 - 🐧 Sayfanın en üstünde ortalanmış **Tux** logosu
-- 📄 Altı sayfalı, birbirine bağlı çok sayfalı yapı
+- 📄 Her dil için yedi ayrı, birbirine bağlı HTML sayfası
+- 🌐 Türkiye Türkçesi ve US English için ayrı sayfa dosyaları
 - 🔗 Tüm sayfalarda **birebir aynı** üst menü ve alt menü bağlantıları
 - ✅ Bulunulan sayfayı vurgulayan aktif menü durumu
 - ✉️ Her sayfanın altında, `bilgi@linux.web.tr` adresine e-posta gönderen
@@ -100,7 +105,7 @@ alır. Alt menüde de aynı bağlantı kümesi bulunur.
   (`0x2B0ABE1386A02C04`)
 - 📱 Mobil uyumlu (duyarlı) yerleşim
 - 🎨 Açık tema, yeşil vurgu rengi ve kart tabanlı sade tasarım
-- 🧩 Harici bağımlılık yok; tek başına çalışan HTML dosyaları
+- 🧩 Harici bağımlılık veya derleme adımı yok; tek başına çalışan HTML dosyaları
 - ♿ Anlamsal HTML, `alt` metinleri ve `aria-label` ile temel erişilebilirlik
 - 🈺 Türkiye Türkçesi içerik
 
@@ -140,12 +145,23 @@ Herhangi bir derleme, kurulum veya bağımlılık adımı yoktur.
 
 ```text
 lga_web/
-├── index.html              # Ana sayfa
-├── hakkimizda.html         # Hakkımızda
-├── neler-yapiyoruz.html    # Faaliyetler
-├── etkinlikler.html        # Etkinlik takvimi
-├── topluluk.html           # Topluluk
-├── katil.html              # Katılım rehberi
+├── index.html              # Türkçe ana sayfa
+├── hakkimizda.html         # Türkçe: Hakkımızda
+├── neler-yapiyoruz.html    # Türkçe: Faaliyetler
+├── etkinlikler.html        # Türkçe: Etkinlik takvimi
+├── raporlar.html           # Türkçe: Raporlar
+├── topluluk.html           # Türkçe: Topluluk
+├── katil.html              # Türkçe: Katılım rehberi
+├── en/                     # US English sayfaları
+│   ├── index.html
+│   ├── about.html
+│   ├── what-we-do.html
+│   ├── events.html
+│   ├── reports.html
+│   ├── community.html
+│   └── join.html
+├── site.css                # Ortak görsel düzenlemeler
+├── site.js                 # Dil seçici ve sayfa eşlemesi
 ├── img/
 │   └── 250px-Tux.svg.png   # Tux logosu
 ├── .github/
@@ -161,8 +177,11 @@ lga_web/
 └── SECURITY.md             # Güvenlik politikası
 ```
 
-Her HTML dosyası kendi CSS'ini `<style>` etiketi içinde barındırır. Bu sayede
-site, herhangi bir sunucu veya derleme aracı olmadan da açılabilir.
+Sayfalar içerik ve URL bakımından birbirinden bağımsız, statik HTML dosyalarıdır.
+`site.js` yalnızca dil seçiciyi ekleyip eşleşen dil sayfasına yönlendirir; sayfa
+metinlerini çalışma anında değiştiren bir çeviri kataloğu kullanmaz. Ortak
+görsel düzenlemeler `site.css` içindedir. Site, derleme adımı olmadan doğrudan
+tarayıcıda veya bir HTTP sunucusu üzerinden açılabilir.
 
 ---
 
@@ -175,7 +194,7 @@ site, herhangi bir sunucu veya derleme aracı olmadan da açılabilir.
   son satır ortalanır (`text-align-last: center`).
 - **Kartlar:** `repeat(auto-fit, minmax(220px, 1fr))` ızgarası ile ekran
   genişliğine göre kendiliğinden sarılır.
-- **Menü:** Üst menü yapışkan (`position: sticky`) ve yarı saydam arka planlıdır.
+- **Menü:** Üst menü, açık yeşil zeminli ve duyarlı bir gezinme çubuğudur.
 - **Yazı tipi:** Sistem yazı tipleri (`Segoe UI`, `Inter`, `system-ui`);
   harici font yüklemesi yapılmaz.
 - **GPG notu:** `.gpg-note` sınıfı, anahtar kimliğini sade bir kod etiketi

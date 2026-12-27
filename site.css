@@ -1,0 +1,117 @@
+/* Shared presentation for the Linux Growth Network site. */
+:root {
+  --bg: #f6f8fa;
+  --ink: #1b2430;
+  --muted: #5b6775;
+  --accent: #2f7d32;
+  --accent-soft: #e7f3e7;
+  --line: #dde3e9;
+  --card: #ffffff;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.hero {
+  position: relative;
+  padding: 22px 24px 36px;
+  background:
+    radial-gradient(ellipse at 50% 0%, #fff 0%, transparent 65%),
+    linear-gradient(180deg, #eef4f0 0%, var(--bg) 100%);
+}
+
+.tux-logo { width: 140px; }
+
+nav.main-nav {
+  position: static;
+  width: min(960px, calc(100% - 32px));
+  margin: 14px auto 0;
+  border: 1px solid #cde5cd;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  backdrop-filter: none;
+}
+
+nav.main-nav ul {
+  justify-content: center;
+  flex-wrap: wrap;
+  overflow: visible;
+}
+
+nav.main-nav a {
+  padding: 12px 14px;
+  color: #42634a;
+  font-size: .82rem;
+  letter-spacing: .035em;
+  text-transform: uppercase;
+}
+
+nav.main-nav a:hover,
+nav.main-nav a.active {
+  color: var(--accent);
+}
+
+main {
+  max-width: 1000px;
+  padding-top: 24px;
+}
+
+main > section:not(.join-box) {
+  margin-bottom: 18px;
+  padding: 26px 30px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  box-shadow: 0 2px 8px rgba(27, 36, 48, .04);
+}
+
+main > .page-head {
+  margin-bottom: 18px;
+}
+
+.cards .card {
+  box-shadow: none;
+}
+
+.join-box {
+  border-color: #cde5cd;
+}
+
+.language-picker {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  z-index: 20;
+}
+
+.language-picker select {
+  min-width: 194px;
+  padding: 11px 36px 11px 14px;
+  border: 1px solid #d5dce2;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, .96);
+  box-shadow: 0 3px 14px rgba(27, 36, 48, .10);
+  color: var(--ink);
+  font: inherit;
+  font-size: .88rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.language-picker select:focus-visible {
+  outline: 3px solid rgba(47, 125, 50, .28);
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .hero { padding: 66px 18px 28px; }
+  .tux-logo { width: 108px; }
+  nav.main-nav { width: calc(100% - 24px); }
+  nav.main-nav a { padding: 10px 9px; font-size: .74rem; }
+  main { padding: 22px 14px 48px; }
+  main > section:not(.join-box) { padding: 20px 18px; }
+  .language-picker { top: 10px; right: 10px; }
+  .language-picker select { min-width: 164px; padding: 9px 30px 9px 10px; }
+}
